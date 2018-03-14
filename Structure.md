@@ -11,7 +11,7 @@ public void SetUserAgent(HttpClient client, string userAgent, string version)
 All derived handlers call into the `SetupClient` method to set up the `HttpClient` with the "If-Modified-Since"-Header and the "UserAgent"-Header, if values are provided. The `SetUserAgent` method allows you to modify the "UserAgent"-Header of an existing `HttpClient`.
 
 ### Usage 
-In our MVVM-driven world, we often use containerized Locators. Following these, you can either create new instances directly or register the interface with your Locator:
+In our MVVM-driven world, we often use Locators. You can either create new instances directly or register the interface with your Locator:
 
 ```csharp 
 //example: MVVMLight SimpleIoc registration:
