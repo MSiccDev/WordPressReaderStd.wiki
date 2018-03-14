@@ -8,7 +8,7 @@ public HttpClient SetupClient(DateTime? modifiedSince = null, string userAgent =
 public void SetUserAgent(HttpClient client, string userAgent, string version)
 ```
 
-All derived handlers call into the `SetupClient` method to set up the `HttpClient` with the "If-Modified-Since"-Header and the "UserAgent"-Header, if values are provided. The `SetUserAgent` method allows you to modify the "UserAgent"-Header of an existing `HttpClient`.
+All derived handlers call into the `SetupClient` method to set up the `HttpClient` with the "If-Modified-Since"-Header and the "User-Agent"-Header, if values are provided. The `SetUserAgent` method allows you to modify the "User-Agent"-Header of an existing `HttpClient`.
 
 ### Usage 
 In our MVVM-driven world, we often use Locators. You can either create new instances directly or register the interface with your Locator:
