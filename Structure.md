@@ -25,8 +25,8 @@ var postsHandler = new PostsHandler(null, "MyAwesomeApp", "1.0.0")
 ## Entity models
 WordPressReader Standard converts the raw json-responses into `WordPressEntity`-Models. There are two types:
 
-* `WordPressEntity<TWordPressEntity>`: used for single WordPressEntities, for example a single post
-* `WordPressEntitySet<TWordPressEntity>`: used for lists of WordPressEntities, for example a list of posts
+* `WordPressEntity<TWordPressEntity>`: used for single WordPressEntities, e.g. a single post
+* `WordPressEntitySet<TWordPressEntity>`: used for lists of WordPressEntities, e.g. a list of posts
 
 Both Model types also provide the raw json string as well as an `ApiError` property. Use the `Raw` property to create your own models or for caching purposes. 
 
