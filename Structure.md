@@ -3,8 +3,10 @@ Even though the structure is not that complicated and all methods are fully comm
 ## Handler interfaces
 The library uses handlers for getting the different entitiy types from the WordPress API. All handlers are derived from the `BaseHandler` class, which provides two methods:
 
-* `public HttpClient SetupClient(DateTime? modifiedSince = null, string userAgent = null, string version = null)`
-* `public void SetUserAgent(HttpClient client, string userAgent, string version)`
+```csharp 
+public HttpClient SetupClient(DateTime? modifiedSince = null, string userAgent = null, string version = null)
+public void SetUserAgent(HttpClient client, string userAgent, string version)
+```
 
 All derived handlers call into the `SetupClient` method to set up the `HttpClient` with the "If-Modified-Since"=Header and the "UserAgent"-Header, if values are provided. The `SetUserAgent` method allows you to modify the "UserAgent"-Header of an existing `HttpClient`.
 
