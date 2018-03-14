@@ -10,3 +10,4 @@ _[Links will be added as soon as the corresponding Wiki-page is ready]_
 * Getting Basic User information
 * Helpers and Extensions
 
+WordPressReader Standard is built using .netStandard 1.4 which makes it usable in a lot of platforms, including WPF, UWP and Xamarin.
