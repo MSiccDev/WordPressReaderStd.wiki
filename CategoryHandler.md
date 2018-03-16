@@ -17,13 +17,13 @@ var handler = new CategoryHandler(DateTime.Now, "MyAwesomeApp", "1.0.0");
 SimpleIoc.Default.Register<ICategoryHandler>(()=> new CategoryHandler(DateTime.Now, "MyAwesomeApp", "1.0.0"));
 ```
 
-#### getting a list of pages with default parameters:
+#### getting a list of categories with default parameters:
 ```csharp
 var categories = handler.GetCategoriesAsync("yourBaseUrl");
 ```
 Note that you have optional parameters for pages, page counts, and order of the results.
 
-#### get a single page by its id:
+#### get a single category by its id:
 ```csharp
 var category = handler.GetCategoryAsync("yourBaseUrl", 12345);
 ```
