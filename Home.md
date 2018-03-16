@@ -3,7 +3,7 @@ In this wiki, you will find all information about how to use WordPressReaderStd.
 _[Links will be added as soon as the corresponding Wiki-page is ready]_
 * [Structure](https://github.com/MSiccDev/WordPressReaderStd/wiki/Structure)
 * [PostsHandler](https://github.com/MSiccDev/WordPressReaderStd/wiki/PostsHandler)
-* Getting Pages
+* [PageHandler](https://github.com/MSiccDev/WordPressReaderStd/wiki/PageHandler)
 * Getting and Posting Comments
 * Getting and Searching Tags
 * Getting Media
