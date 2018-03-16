@@ -8,7 +8,7 @@ _[Links will be added as soon as the corresponding Wiki-page is ready]_
 * [TagHandler](https://github.com/MSiccDev/WordPressReaderStd/wiki/TagHandler)
 * [CategoryHandler](https://github.com/MSiccDev/WordPressReaderStd/wiki/CategoryHandler)
 * [MediaHandler](https://github.com/MSiccDev/WordPressReaderStd/wiki/MediaHandler)
-* Getting Basic User information
+* [UserHandler](https://github.com/MSiccDev/WordPressReaderStd/wiki/UserHandler)
 * Helpers and Extensions
 
 WordPressReader Standard is built using .netStandard 1.4 which makes it usable on a lot of platforms, including WPF, UWP and Xamarin.
