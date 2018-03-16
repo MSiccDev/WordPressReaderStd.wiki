@@ -1,5 +1,3 @@
-In this wiki, you will find all information about how to use WordPressReaderStd.
-
 _[Links will be added as soon as the corresponding Wiki-page is ready]_
 * [Structure](https://github.com/MSiccDev/WordPressReaderStd/wiki/Structure)
 * [PostsHandler](https://github.com/MSiccDev/WordPressReaderStd/wiki/PostsHandler)
