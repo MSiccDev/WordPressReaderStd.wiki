@@ -17,7 +17,7 @@ var handler = new MediaHandler(DateTime.Now, "MyAwesomeApp", "1.0.0");
 SimpleIoc.Default.Register<IMediaHandler>(()=> new MediaHandler(DateTime.Now, "MyAwesomeApp", "1.0.0"));
 ```
 
-#### getting a list of pages with default parameters:
+#### getting a list of media with default parameters:
 ```csharp
 var media = handler.GetMediaAsync("yourBaseUrl");
 ```
