@@ -6,7 +6,7 @@ _[Links will be added as soon as the corresponding Wiki-page is ready]_
 * [PageHandler](https://github.com/MSiccDev/WordPressReaderStd/wiki/PageHandler)
 * Getting and Posting Comments
 * Getting and Searching Tags
-* Getting Categories
+* [CategoryHandler](https://github.com/MSiccDev/WordPressReaderStd/wiki/CategoryHandler)
 * Getting Media
 * Getting Basic User information
 * Helpers and Extensions
