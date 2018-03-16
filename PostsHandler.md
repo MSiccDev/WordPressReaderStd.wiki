@@ -38,11 +38,11 @@ var post = handler.GetPostBySlugAsync("yourBaseUrl", "slug");
 #### get a list of posts with tag ids:
 (to get the tag ids, use the TagHandler or extract them from other objects)
 ```csharp
-var post = handler.GetPostsByTagsAsync("yourBaseUrl", { 4567, 4568 });
+var posts = handler.GetPostsByTagsAsync("yourBaseUrl", { 4567, 4568 });
 ```
 #### search for posts:
 ```csharp
-var post = handler.SearchPostsAsync("yourBaseUrl", "your search terms");
+var posts = handler.SearchPostsAsync("yourBaseUrl", "your search terms");
 ```
 Note that you have optional parameters for pages, page counts, and order of the results.
 
