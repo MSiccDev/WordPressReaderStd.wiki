@@ -27,5 +27,5 @@ Note that you have optional parameters for pages, page counts, and order of the 
 ```csharp
 var page = handler.GetPageAsync("yourBaseUrl", 12345);
 ```
-All above calls will result in a WordPressEntitySet<TWordPressEntity> or a WordPressEntity<TWordPressEntity>. If there was an error on the API side, the `Error` property will be filled, otherwise it will be `null` and the `Value` will hold the result.
+All above calls will result in a `WordPressEntitySet<TWordPressEntity>` or a `WordPressEntity<TWordPressEntity>`. If there was an error on the API side, the `Error` property will be filled, otherwise it will be `null` and the `Value` will hold the result.
 
