@@ -28,7 +28,7 @@ WordPressReader Standard converts the raw json-responses into `WordPressEntity`-
 * `WordPressEntity<TWordPressEntity>`: used for single WordPressEntities, e.g. a single post
 * `WordPressEntitySet<TWordPressEntity>`: used for lists of WordPressEntities, e.g. a list of posts
 
-Both Model types also provide the raw json string as well as an `ApiError` property. Use the `Raw` property to create your own models or for caching purposes. 
+Both Model types also provide the raw json string as well as an `Error` property. Use the `Raw` property to create your own models or for caching purposes. 
 
 ## Extensibility
 Because of their generic implementation, WordPressEntities can easily be used to match your WordPress models (which may differ from the standard implementation this library provides). If you need a `Handler` for different endpoint, you can easily create one by deriving from the `BaseHandler` class.
