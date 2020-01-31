@@ -25,7 +25,7 @@ Note that you have optional parameters for pages and page counts.
 
 #### post anonymous comment:
 ```csharp
-var newComment = handler.CreateAnonymousComment("yourBaseUrl", "AuthorName", "email@dot.com", postId: 12345, parentId:78901);
+var newComment = handler.CreateAnonymousCommentAsync("yourBaseUrl", "AuthorName", "email@dot.com", postId: 12345, parentId:78901);
 ```
 If a `parentId` is provided, the comment is posted as response to the corresponding comment. The request will give you the newly created comment back. You can then insert it locally into your existing comments list that may already have been downloaded before.
 
